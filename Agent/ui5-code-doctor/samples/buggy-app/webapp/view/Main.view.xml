@@ -1,0 +1,39 @@
+<mvc:View
+	controllerName="demo.orders.controller.Main"
+	xmlns:mvc="sap.ui.core.mvc"
+	xmlns:core="sap.ui.core"
+	xmlns="sap.m">
+	<Page title="{i18n>appTitle}">
+		<headerContent>
+			<Button icon="sap-icon://refresh" press=".onRefresh"/>
+		</headerContent>
+		<content>
+			<SearchField width="400px" search=".onSearch"/>
+			<Table id="ordersTable" items="{/orders}" mode="SingleSelectMaster">
+				<columns>
+					<Column><Text text="Order"/></Column>
+					<Column><Text text="Customer"/></Column>
+					<Column><Text text="Amount"/></Column>
+					<Column><Text text="Status"/></Column>
+				</columns>
+				<items>
+					<ColumnListItem type="Navigation" press=".onEdit">
+						<cells>
+							<Text text="{orders>id}"/>
+							<Text text="{orders>customer}"/>
+							<Text text="{orders>amount}"/>
+							<ObjectStatus text="{orders>status}"/>
+						</cells>
+					</ColumnListItem>
+				</items>
+			</Table>
+			<core:HTML id="notePreview"/>
+		</content>
+		<footer>
+			<Toolbar>
+				<ToolbarSpacer/>
+				<Button text="Delete" type="Reject" press=".onDelete"/>
+			</Toolbar>
+		</footer>
+	</Page>
+</mvc:View>

@@ -1,0 +1,13 @@
+<mvc:View
+    controllerName="__APP_ID_DOTTED__.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true"
+    class="sapUiSizeCompact"
+    xmlns="sap.m">
+    <!--
+        class="sapUiSizeCompact" on the root view forces compact density for
+        every control in this app - both views, and every dialog fragment -
+        matching the migration design standard. Do not remove it.
+    -->
+    <App id="app"/>
+</mvc:View>

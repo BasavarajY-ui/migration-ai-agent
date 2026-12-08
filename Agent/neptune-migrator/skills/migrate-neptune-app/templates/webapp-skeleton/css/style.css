@@ -1,0 +1,28 @@
+/* ==========================================================================
+   Workspace-standard layout-alignment utilities.
+   See references/MIGRATION-PLAYBOOK.md "Layout alignment" for why these exist.
+   Keep both classes as-is; apply them wherever this app has the same
+   sap.f.DynamicPage + layout:Grid + table headerToolbar combination.
+   ========================================================================== */
+
+/* Apply to a layout:Grid used as a DynamicPageHeader filter row, so its
+   first column's content lines back up with the page title / table
+   column headers instead of being pushed right by the Grid's own
+   column-gutter margin. Do NOT also add "sapUiNoMargin" to the same
+   element - that class sets margin:0 !important and cancels this. */
+.xxxFilterGrid {
+    margin-left: -1rem;
+}
+
+/* Apply to a table's headerToolbar (sap.m.Toolbar) so a SearchField/Button
+   inside it lines up with the table's own column headers instead of the
+   toolbar's own default horizontal padding. !important is required to
+   beat the more specific built-in sapMTB.sapMTBNewFlex.sapMTBStandard rule. */
+.xxxFlushToolbar {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+/* ==========================================================================
+   App-specific styles ported from the Neptune source below this line.
+   ========================================================================== */

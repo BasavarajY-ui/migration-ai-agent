@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>__APP_TITLE__</title>
+    <style>
+        html, body, #content {
+            height: 100%;
+        }
+    </style>
+    <!--
+        The version below (1.120.50) was verified to actually exist on the
+        ui5.sap.com CDN while building this template - CDN version folders do
+        NOT always match a plausible-looking "x.y.0" guess (1.120.15 and
+        1.120.0 both 404'd during the reference app A migration before this
+        exact patch was found). Before reusing this file, re-check
+        https://ui5.sap.com/version.json for the current patch of whichever
+        minor version this app should target, and update BOTH this src and
+        ui5.yaml's framework.version to match.
+    -->
+    <script
+        id="sap-ui-bootstrap"
+        src="https://ui5.sap.com/1.120.50/resources/sap-ui-core.js"
+        data-sap-ui-theme="sap_horizon"
+        data-sap-ui-resourceroots='{"__APP_ID_DOTTED__": "./"}'
+        data-sap-ui-compatVersion="edge"
+        data-sap-ui-async="true"
+        data-sap-ui-frameOptions="trusted"
+        data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"
+        data-sap-ui-libs="sap.m,sap.ui.core,sap.f,sap.ui.layout">
+    </script>
+</head>
+<body class="sapUiBody" id="content">
+    <div
+        data-sap-ui-component
+        data-name="__APP_ID_DOTTED__"
+        data-id="container"
+        data-settings='{"id" : "__APP_ID_CAMEL__"}'
+        style="height: 100%;">
+    </div>
+</body>
+</html>
